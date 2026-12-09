@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajat Sharma | Assignments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- invisible link targets: they never scroll, so the list stays still -->
+    <span class="target" id="p1"></span>
+    <span class="target" id="p2"></span>
+    <span class="target" id="p3"></span>
+    <span class="target" id="p4"></span>
+    <span class="target" id="p5"></span>
+    <span class="target" id="p6"></span>
+    <span class="target" id="p7"></span>
+    <span class="target" id="p8"></span>
+    <span class="target" id="p9"></span>
+    <span class="target" id="p10"></span>
+    <span class="target" id="p11"></span>
+    <span class="target" id="p12"></span>
+    <span class="target" id="p13"></span>
+    <span class="target" id="p14"></span>
+    <span class="target" id="p15"></span>
+    <span class="target" id="p16"></span>
+    <span class="target" id="p17"></span>
+    <span class="target" id="p18"></span>
+    <span class="target" id="p19"></span>
+    <span class="target" id="p20"></span>
+
+    <div class="container">
+        <div class="header">
+            <h1>C Programming Assignment</h1>
+            <p>By - Rajat Sharma - <span>BCA 1 Semester - Dezyne &Eacute;cole College</span></p>
+        </div>
+        <div class="main">
+            <div class="left-panel">
+                <h2>int program = [20]</h2>
+                <ul>
+                    <li><a href="#p1" onclick="loadFile('programs/program1.c', 1)">Program 1</a></li>
+                    <li><a href="#p2" onclick="loadFile('programs/program2.c', 2)">Program 2</a></li>
+                    <li><a href="#p3" onclick="loadFile('programs/program3.c', 3)">Program 3</a></li>
+                    <li><a href="#p4" onclick="loadFile('programs/program4.c', 4)">Program 4</a></li>
+                    <li><a href="#p5" onclick="loadFile('programs/program5.c', 5)">Program 5</a></li>
+                    <li><a href="#p6" onclick="loadFile('programs/program6.c', 6)">Program 6</a></li>
+                    <li><a href="#p7" onclick="loadFile('programs/program7.c', 7)">Program 7</a></li>
+                    <li><a href="#p8" onclick="loadFile('programs/program8.c', 8)">Program 8</a></li>
+                    <li><a href="#p9" onclick="loadFile('programs/program9.c', 9)">Program 9</a></li>
+                    <li><a href="#p10" onclick="loadFile('programs/program10.c', 10)">Program 10</a></li>
+                    <li><a href="#p11" onclick="loadFile('programs/program11.c', 11)">Program 11</a></li>
+                    <li><a href="#p12" onclick="loadFile('programs/program12.c', 12)">Program 12</a></li>
+                    <li><a href="#p13" onclick="loadFile('programs/program13.c', 13)">Program 13</a></li>
+                    <li><a href="#p14" onclick="loadFile('programs/program14.c', 14)">Program 14</a></li>
+                    <li><a href="#p15" onclick="loadFile('programs/program15.c', 15)">Program 15</a></li>
+                    <li><a href="#p16" onclick="loadFile('programs/program16.c', 16)">Program 16</a></li>
+                    <li><a href="#p17" onclick="loadFile('programs/program17.c', 17)">Program 17</a></li>
+                    <li><a href="#p18" onclick="loadFile('programs/program18.c', 18)">Program 18</a></li>
+                    <li><a href="#p19" onclick="loadFile('programs/program19.c', 19)">Program 19</a></li>
+                    <li><a href="#p20" onclick="loadFile('programs/program20.c', 20)">Program 20</a></li>
+                </ul>
+            </div>
+            <div class="right-panel">
+                <h2 id="filename">Select a program</h2>
+                <pre id="code"></pre>
+            </div>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 Rajat Sharma. All rights reserved.</p>
+        </div>
+    </div>
+
+<script>
+var arr = [
+    "1. WAP to input student name and three subject marks from user and print its name, total of marks, percentage and division using else if ladder.",
+    "2. Write A Program to Take input from user and check number is prime or not.",
+    "3. WAP to input television price from user and calculate net television amount: If television is Colored & 24” discount = 10% or 32” discount = 15%. If television is B & W & 21” discount = 12%.",
+    "4. WAP to input a number from user and print number is palindrome or not using while loop.",
+    "5. WAP to input a number from user and check number is prime or not using while loop.",
+    "6. WAP to input a limit from user and print all Armstrong numbers between limit.",
+    "7. WAP to Print a Diamond Pattern or input a limit from user To Print a Diamond Pattern.",
+    "8. WAP to input a number from user and print its binary number.",
+    "9. WAP to input 10 array elements from user and find first and second maximum numbers.",
+    "10. WAP to input 10 elements from user and search an element that is given by user and print it.",
+    "11. WAP to input 10 elements from user and insert new element at a given position by user.",
+    "12. WAP to input 10 unique elements from user and print all prime elements available in array. Validate, if any repeated element from user it’s not accepted by array.",
+    "13. WAP to input a number from user and print it into the following series. (Input – 124, Output: 1, 12, 124, 2, 24, 4)",
+    "14. WAP to declare two 3X3 matrix and input dimensions by user and then check it, if dimensions are correct then multiply it else print error message.",
+    "15. WAP to input 10 elements from user and sort it in ascending order and print it using Selection Sort & bubble sort. (Choose sorting option from user)",
+    "16. WAP to input 3X3 matrix from user and print sum of all rows elements.",
+    "17. WAP to input 3X3 matrix from user and print sum of all column element.",
+    "18. WAP to input a String from user and print it in the following pattern. (Example: Input Data – DOG, Output – D, DO, DOG, O, OG, G).",
+    "19. WAP to input a limit from user and print the following series. ( 1, 8 , 72, 46, 521… n).",
+    "20. WAP to input a limit from user and print Fibonacci Series."
+];
+function loadFile(filename, index) {
+
+    fetch(filename)
+    .then(response => {
+        if (!response.ok)
+            throw new Error("Cannot load file");
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("filename").textContent =
+            arr[index - 1];
+
+        document.getElementById("code").textContent =
+            data;
+    })
+    .catch(error => {
+        document.getElementById("code").textContent =
+            error.message;
+    });
+
+}
+</script>
+</body>
+</html>
