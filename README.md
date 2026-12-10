@@ -1,6 +1,6 @@
 # C Programming Assignment
 
-Live: 
+Live: https://c-assignments.netlify.app/
 
 A small web page that shows my **C programming assignment** in one place. Click a program in the list on the left, and its question and full source code appear on the right.
 
